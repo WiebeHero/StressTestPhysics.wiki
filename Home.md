@@ -65,5 +65,7 @@ After that entire rant and fiasco of something else, i decided to go ahead, and 
 # The testing, iteration 3.
 After all of this, i could finally start with my tests. I performed the simulations with the appriopiate settings of just regurarly moving the box, Moving and rotating the box, with either 1000, 2000, or 3000 squares inside. I put them all into graphs and the testing results are down below:
 
-<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Graphs/Definitive/1000x1000Move.png" width="200" style="float:left;">
-<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Graphs/Definitive/2000x2000Move.png" width="200" style="float:left;">
+### 1000x1000 Move
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Graphs/Definitive/1000x1000Move.png">
+### 2000x2000 Move
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Graphs/Definitive/2000x2000Move.png">
