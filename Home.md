@@ -67,5 +67,18 @@ After all of this, i could finally start with my tests. I performed the simulati
 
 ### 1000x1000 Move
 <img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Graphs/Definitive/1000x1000Move.png">
+
 ### 2000x2000 Move
 <img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Graphs/Definitive/2000x2000Move.png">
+
+### 3000x3000 Move
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Graphs/Definitive/3000x3000Move.png">
+
+### 1000x1000 Move and rotate
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Graphs/Definitive/1000x1000MoveAndRotate.png">
+
+### 2000x2000 Move
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Graphs/Definitive/2000x2000MoveAndRotate.png">
+
+### 3000x3000 Move
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Graphs/Definitive/3000x3000MoveAndRotate.png">
