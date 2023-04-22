@@ -27,8 +27,8 @@ This was my plan from the start, and so, i started with setting my testing envir
 I set up the setup in Unity quite easily, you can see this in the repository itself. And creating the same testing scenario was not that difficult either inside of Godot. The process was moving along quickly. On top of this, to reproduce the same enviroment, i removed the skybox inside of unity (Godot as a standard doesnt have one.)
 
 # The testing, iteration 1.
-<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Images/GodotSetup.png" width="600" style="float: left;">
-<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Images/UnitySetup.png" width="600">
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Images/GodotSetup.png" width="500" style="float: left;">
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Images/UnitySetup.png" width="500">
 
 This is how both of my setups look like, now that i did everything i thought i needed to do, i started testing, and recording the results to a txt file. In total for my first testing iteration, i did a total of 18 tests. Here are some of the graphs:
 
