@@ -33,12 +33,12 @@ I set up the setup in Unity quite easily, you can see this in the repository its
 This is how both of my setups look like, now that i did everything i thought i needed to do, i started testing, and recording the results to a txt file. In total for my first testing iteration, i did a total of 18 tests. Here are some of the graphs:
 
 ## 1500x1500 Move and Rotate (Moving and rotating 1500 squares and 1500 spheres)
-<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/UnityResults/Old/1500x1500MoveAndRotate/1500x1500MoveAndRotate.png" width="600" style="float: left;">
-<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/GodotResults/Old/1500x1500MoveAndRotate/1500x1500MoveAndRotate.png" width="600">
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/UnityResults/Old/1500x1500MoveAndRotate/1500x1500MoveAndRotate.png" width="800" style="float: left;">
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/GodotResults/Old/1500x1500MoveAndRotate/1500x1500MoveAndRotate.png" width="800">
 
 ## 1000x1000 Move and Rotate (Moving and rotating 1000 squares and 1000 spheres)
-<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/UnityResults/Old/1000x1000MoveAndRotate/1000x1000MoveAndRotate.png" width="600" style="float: left;">
-<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/GodotResults/Old/1000x1000MoveAndRotate/MoveAndRotate1000x1000.png" width="600">
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/UnityResults/Old/1000x1000MoveAndRotate/1000x1000MoveAndRotate.png" width="800" style="float: left;">
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/GodotResults/Old/1000x1000MoveAndRotate/MoveAndRotate1000x1000.png" width="800">
 
 However, going by the graphs and their description, you can already see the first problem. What the heck? Why, if we increase the object amount, doesn't godot even give a change? With this, i knew my testing data was invalid. So i went back to the drawing board to see what issues there were.
 
