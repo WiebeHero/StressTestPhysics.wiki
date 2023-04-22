@@ -27,8 +27,30 @@ This was my plan from the start, and so, i started with setting my testing envir
 I set up the setup in Unity quite easily, you can see this in the repository itself. And creating the same testing scenario was not that difficult either inside of Godot. The process was moving along quickly. On top of this, to reproduce the same enviroment, i removed the skybox inside of unity (Godot as a standard doesnt have one.)
 
 # The testing, iteration 1.
-<picture>
- <source media="(prefers-color-scheme: dark)" srcset="">
- <source media="(prefers-color-scheme: dark)" srcset="Unity testing scenario">
-</picture>
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Images/GodotSetup.png" width="600" style="float: left;">
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Images/UnitySetup.png" width="600">
 
+This is how both of my setups look like, now that i did everything i thought i needed to do, i started testing, and recording the results to a txt file. In total for my first testing iteration, i did a total of 18 tests. Here are some of the graphs:
+
+## 1500x1500 Move and Rotate (Moving and rotating 1500 squares and 1500 spheres)
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/UnityResults/Old/1500x1500MoveAndRotate/1500x1500MoveAndRotate.png" width="600" style="float: left;">
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/GodotResults/Old/1500x1500MoveAndRotate/1500x1500MoveAndRotate.png" width="600">
+
+## 1000x1000 Move and Rotate (Moving and rotating 1000 squares and 1000 spheres)
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/UnityResults/Old/1000x1000MoveAndRotate/1000x1000MoveAndRotate.png" width="600" style="float: left;">
+<img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/GodotResults/Old/1000x1000MoveAndRotate/MoveAndRotate1000x1000.png" width="600">
+
+However, going by the graphs and their description, you can already see the first problem. What the heck? Why, if we increase the object amount, doesn't godot even give a change? With this, i knew my testing data was invalid. So i went back to the drawing board to see what issues there were.
+
+# Issues iteration 1
+I first of all, decided to do more research into the subject. And looked on YouTube if someone had done something similar, and someone had. Where i found this testing session:
+[The testing session, in question.](https://www.youtube.com/watch?v=GPgkW0h4r1k)
+
+The individual in this video was talking about something called 'Physics frames' and i had no clue what he was talking about, so i did research to find out what it even meant. It is a variable you can set in both engines to dictate how many times a physics calculation should be performed in 1 second. Hence the name 'Physics Frames'. However, those were not the only issues. There were many other settings that could use changing to make the testing scenario's as accurate as possible with each other, these settings include:
+- Solver Iterations: This dictates the accuracy of collisions, the higher the value, the more accurate the collisions will be, but the higher the cost for CPU power
+- Time before sleep: Dictates when an object can 'fall asleep' after not moving for a certain timeframe.
+
+After changing these settings in my project, i thought that i could start again, with my simulations. But then disaster struck, once more.
+
+# The testing, iteration 2.
+After i had performed my testing for iteration 2, on a smaller sample size, i noticed something wrong in the Godot scene when taking a closer look, i could not find ANY spheres inside of the box? How could this be? I decided to say that my testing results, AGAIN, were invalid and went off to investigate. I went ahead to increase the Mesh size of the sphere so i could properly see what was going on.
