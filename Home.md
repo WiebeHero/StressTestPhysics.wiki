@@ -61,3 +61,7 @@ For some weird reason, the spheres were flying out of the box, i thought this to
 
 ## Even more issues
 After that entire rant and fiasco of something else, i decided to go ahead, and keep going, but after another testing session WITHOUT the spheres, i saw that even the DELTA TIME was wrong. I saw frames moving by like a slideshow, (1 FPS) while the console was happily anouncing that the DELTA TIME, in both engines, was 0.13. I later, meaning while writing this report, was probably caused by my incompetence since i put a maximum timestep on both engines. But this was also to just prevent me slaving away hours for the simulations to be finished. So, i made my own system that recorded the milliseconds between each Update() call. Which, after multiple tests, provided me with accurate data.
+
+# The testing, iteration 3.
+After all of this, i could finally start with my tests. I performed the simulations with the appriopiate settings of just regurarly moving the box, Moving and rotating the box, with either 1000, 2000, or 3000 squares inside. I put them all into graphs and the testing results are down below:
+
