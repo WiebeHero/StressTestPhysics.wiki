@@ -84,4 +84,4 @@ After all of this, i could finally start with my tests. I performed the simulati
 <img src="https://github.com/WiebeHero/StressTestPhysics/blob/main/Graphs/Definitive/3000x3000MoveAndRotate.png">
 
 # Conclusion
-So Unity comes out on top a 100% when it comes to their collision based systems, Godot just seems to have to many issues/unoptimized physics systems in their default node based setup. From the results you can also see that godot just in general has LARGE lagspikes, while in Unity these are kept at a minimal.
+So Unity comes out on top a 100% when it comes to their collision based systems, Godot just seems to have to many issues/unoptimized physics systems in their default node based setup. From the results you can also see that godot just in general has LARGE lagspikes, while in Unity these are kept at a minimal. Unity's collision system is more stable, while Godots physics system is irratic and unpredictable, despite there being a limit of the physic ticks.
