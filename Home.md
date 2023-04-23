@@ -11,7 +11,7 @@ This project is meant to stress test the physics engines inside of Unity and God
 This will be simply done by tracking the delta time between frames and recording them into a txt document. These findings will be put into a multitude of graphs.
 
 ## What kind of collisions are you testing?
-Specifically, i am testing AABB collisions, both in Godot and Unity uses these systems to check collisions between other cubes. AABB collisions check if a certain points of AABB A overlaps with the other AABB B.
+Specifically, i am testing AABB collisions, both in Godot and Unity uses these systems to check collisions between other cubes. AABB collisions check if a boundary of the box overlaps with another.
 
 # The process
 So what i first started doing was work out the plan to actually start recording these performance tests. How it is set up, is like this:
