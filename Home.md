@@ -7,9 +7,11 @@ This project is meant to stress test the physics engines inside of Unity and God
 ## What are you going to test?
  I am curious about how the inner workings of the physics systems work inside of Unity and Godot. And i want to stress test them all in custom physics simulations. I want to especially test this now due to Godot 4 introducing built in physics. This is a perfect oppurtunity to see where i should make a physics based game in.
  
- 
 ## How will you determine there is a difference between the simulations?
 This will be simply done by tracking the delta time between frames and recording them into a txt document. These findings will be put into a multitude of graphs.
+
+## What kind of collisions are you testing?
+Specifically, i am testing AABB collisions, both in Godot and Unity uses these systems to check collisions between other cubes. AABB collisions check if a certain point of AABB A overlaps with the other AABB B.
 
 # The process
 So what i first started doing was work out the plan to actually start recording these performance tests. How it is set up, is like this:
